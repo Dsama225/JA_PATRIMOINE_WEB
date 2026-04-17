@@ -1,0 +1,48 @@
+Act as an expert Frontend Developer and UI/UX Designer specialized in luxury branding. 
+Build a high-end, responsive Landing Page using React.js and Tailwind CSS based on the following architectural concierge concept.
+
+### 🎨 DESIGN SYSTEM & AESTHETICS
+- **Style:** Luxury, minimalist, and "Glassmorphism" touches.
+- **Color Palette:** Deep Charcoal/Black (#121212), Gold (#D4AF37) for accents/icons, and Light Grey (#F5F5F5) for section backgrounds to highlight content cards.
+- **Typography:** - Titles (H1, H2): Classic Serif (use 'Cinzel' or 'Playfair Display') with generous letter-spacing.
+    - Nav/Subtitles: Modern Sans-Serif ('Montserrat').
+    - Body: Humanist Sans-Serif ('Lato' or 'Inter'), Light weight.
+- **Icons:** Thin line-art in Gold.
+
+### 🏗️ TECHNICAL REQUIREMENTS
+- Framework: React (Vite) + Tailwind CSS.
+- Framer Motion for smooth "fade-in-up" scroll animations.
+- Mobile-first hierarchy with a refined, sticky navigation bar.
+
+### 📄 STRUCTURE & CONTENT
+
+1. **Hero Section:**
+   - Full-width high-definition background (placeholder for luxury interior).
+   - Headline: "THE ART OF PRESERVATION" (H1, Serif, Uppercase).
+   - Sub-headline: "Safeguarding the Value of Your Real Estate and Furniture Heritage."
+   - CTA: "Request Private Consultation" (Gold border button).
+
+2. **Dual Expertise Section (Value Prop):**
+   - Two elegant cards: 
+     a) "Architectural Excellence": Focus on aesthetic vision.
+     b) "Operational Mastery": Focus on technical rigor for businesses.
+
+3. **Services Catalogue (3-Pillar Grid):**
+   - **Signature Division:** Restoration of noble materials (wood, marble) and luxury furniture.
+   - **Technical Division:** Precision management of HVAC, Electrical, and Plumbing.
+   - **Environmental Division:** Swimming pools, Landscaping, and Solar Energy.
+   - *Visuals:* Use minimal gold line icons for each.
+
+4. **Corporate/Financial Section:**
+   - Dark themed section focusing on "Cost Optimization," "Asset Value Enhancement," and "Confidentiality."
+   - Clean, professional layout for CFOs/Executives.
+
+5. **Visual Proof (Before/After Gallery):**
+   - Create a polished gallery component. Use a slider or a side-by-side comparison layout showing restoration (e.g., Dull Marble vs. Mirror Finish).
+
+6. **Footer:** - Minimalist, including legal mentions and a discreet contact section.
+
+### 🛠️ INSTRUCTIONS FOR CODE
+- Use functional components and Lucide-React for icons.
+- Ensure the navigation has a "blur" effect (backdrop-filter).
+- Please provide the complete code for `App.jsx`, a `Navbar.jsx` component, and the main `Home.jsx` page.

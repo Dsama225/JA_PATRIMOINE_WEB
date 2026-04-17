@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "odhj7ZGGHW8XfFzadhJ7K"
+uri = "file://artifacts/luxury-concierge/public/hero-bg.png"
+type = "image"
+title = "Luxury dark interior for hero"
+
+[[generated]]
+id = "aDhKviF9Xf3c5c6g_4p_K"
+uri = "file://artifacts/luxury-concierge/public/marble-before.png"
+type = "image"
+title = "Dull aged marble surface"
+
+[[generated]]
+id = "V1Z1pLnPRQ7qaPeo4yajp"
+uri = "file://artifacts/luxury-concierge/public/marble-after.png"
+type = "image"
+title = "Polished luxury marble surface"
+
+[[generated]]
+id = "SIUVluQoeRTdNrEeHLlAy"
+uri = "file://artifacts/luxury-concierge/public/wood-before.png"
+type = "image"
+title = "Worn oak wood floor"
+
+[[generated]]
+id = "R89rfyHK1Qm2f9bjL7G0x"
+uri = "file://artifacts/luxury-concierge/public/wood-after.png"
+type = "image"
+title = "Restored golden oak wood floor"
